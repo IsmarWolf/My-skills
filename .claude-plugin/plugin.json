@@ -1,0 +1,16 @@
+{
+  "name": "my-skills",
+  "version": "0.1.0",
+  "description": "IsmarWolf's Claude Code skills: 3D-printable part design with proof checks, and repo discoverability audits with approval gates.",
+  "author": {
+    "name": "IsmarWolf",
+    "url": "https://github.com/IsmarWolf"
+  },
+  "repository": "https://github.com/IsmarWolf/My-skills",
+  "license": "MIT",
+  "keywords": ["skills", "3d-printing", "openscad", "build123d", "github", "seo", "documentation"],
+  "skills": [
+    "./skills/making/3d-print",
+    "./skills/github/repo-discoverability"
+  ]
+}

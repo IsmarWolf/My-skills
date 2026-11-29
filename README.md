@@ -1,6 +1,6 @@
 # My skills
 
-Agent skills I use with Claude Code to design real parts and keep my projects findable.
+Agent skills I use with Claude Code to fix slow Wi-Fi and keep my projects findable.
 
 Each skill does one job, checks its own work before it calls anything done, and asks before it changes anything outside your chat. Read them, adapt them, make them your own.
 
@@ -42,11 +42,11 @@ Windows: `./scripts/link-skills.ps1` links every skill into `~/.claude/skills`, 
 
 ## Skills
 
-### Making
+### Networking
 
 | Skill | What it does |
 |---|---|
-| [3d-print](skills/making/3d-print/SKILL.md) | Design and change 3D-printable parts with the OpenSCAD and build123d MCP servers. Proves each part before handing it over with the bundled `check_print.py` (wall thickness, watertightness, bed fit), then exports STL/STEP with a spec block for whoever prints it. Needs `pip install trimesh numpy`. |
+| [wifi-speed-doctor](skills/networking/wifi-speed-doctor/SKILL.md) | Diagnose slow or unstable Wi-Fi on Windows, macOS, or Linux, find the real bottleneck (device, Wi-Fi link, router, or ISP), estimate the realistic speed gain, and apply only approved router or client changes with before/after measurement and rollback. Read-only unless you approve a change. |
 
 ### GitHub
 
@@ -56,8 +56,8 @@ Windows: `./scripts/link-skills.ps1` links every skill into `~/.claude/skills`, 
 
 ## Why these skills
 
-- **Proof, not vibes.** A part is printable when the checker says `PASS`, not when the render looks right. A repo is improved when the audit gap is gone, not when the README is longer.
-- **You stay in control.** Skills that touch git, GitHub, or files outside the chat stop for approval first.
+- **Proof, not vibes.** Wi-Fi is faster when the after-measurement says so, not when a setting looks better. A repo is improved when the audit gap is gone, not when the README is longer.
+- **You stay in control.** Skills that touch your router, git, GitHub, or files outside the chat stop for approval first, and never ask for passwords in chat.
 - **Your name on your work.** No co-author trailers or AI credit lines, ever.
 
 ## Contributing

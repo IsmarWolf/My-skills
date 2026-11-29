@@ -9,9 +9,15 @@
     {
       "name": "my-skills",
       "source": "./",
-      "description": "3D-printable part design with proof checks, and repo discoverability audits with approval gates.",
+      "description": "Wi-Fi diagnosis and safe router tuning, and repo discoverability audits with approval gates.",
       "category": "productivity",
-      "keywords": ["skills", "3d-printing", "github", "seo"]
+      "keywords": [
+        "skills",
+        "wifi",
+        "networking",
+        "github",
+        "seo"
+      ]
     }
   ]
 }

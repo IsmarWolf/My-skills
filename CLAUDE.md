@@ -5,7 +5,8 @@ This repo holds IsmarWolf's Claude Code skills, published as the `my-skills` plu
 ## Layout
 
 - `skills/<category>/<skill-name>/SKILL.md`, plus any script the skill runs, in the same folder.
-- Categories: `making` (physical things: 3D printing, hardware), `github` (repos, docs, discoverability). Add a new category only when a skill fits neither.
+- Only skills IsmarWolf wrote go here. Never add a third-party skill from `~/.claude/skills`, even a modified one.
+- Categories: `networking` (Wi-Fi, routers, connectivity), `github` (repos, docs, discoverability). Add a new category only when a skill fits neither.
 - `.claude-plugin/plugin.json` lists every skill folder. `scripts/check_skills.py` fails if a folder is missing from it.
 
 ## Adding or changing a skill

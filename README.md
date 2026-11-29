@@ -1,4 +1,4 @@
-# claude-skills
+# My skills
 
 My Claude Code skills, one folder per skill.
 

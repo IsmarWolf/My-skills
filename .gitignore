@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+*.stl
+*.3mf
+*.step

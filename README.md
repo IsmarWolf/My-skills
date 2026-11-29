@@ -58,7 +58,7 @@ Windows: `./scripts/link-skills.ps1` links every skill into `~/.claude/skills`, 
 
 - **Proof, not vibes.** Wi-Fi is faster when the after-measurement says so, not when a setting looks better. A repo is improved when the audit gap is gone, not when the README is longer.
 - **You stay in control.** Skills that touch your router, git, GitHub, or files outside the chat stop for approval first, and never ask for passwords in chat.
-- **Your name on your work.** No co-author trailers or AI credit lines, ever.
+- **Your name on your work.** When a skill edits your READMEs and docs for better discoverability, the commits are yours alone: no co-author trailers or AI credit lines.
 
 ## Contributing
 

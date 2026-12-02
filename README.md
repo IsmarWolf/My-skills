@@ -1,6 +1,6 @@
 # My skills
 
-Agent skills I use with Claude Code to fix slow Wi-Fi and keep my projects findable.
+Agent skills I use with Claude Code.
 
 Each skill does one job, checks its own work before it calls anything done, and asks before it changes anything outside your chat. Read them, adapt them, make them your own.
 
